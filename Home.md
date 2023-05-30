@@ -1,4 +1,4 @@
-LENIA AND ANT ALGORITHM
+### LENIA AND ANT ALGORITHM
 
 * LENIA info
 * LENIA explanation of code
