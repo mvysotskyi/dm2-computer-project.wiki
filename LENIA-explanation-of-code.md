@@ -16,3 +16,6 @@ After the main rendering cycle, the list of frames is saved as a GIF animation u
 
 Block if __name__ == '__main__': creates an instance of the Lenia class, configures the LeniaVisualizer with the Lenia instance, and determines the number of processes to be processed in parallel (based on the number of processors). Then it creates a multiprocessing.Pool and uses pool.map to execute visualizer.run() for each process in parallel.
 Finally, pool.close() and pool.join() are used to properly close and merge the processes.
+```python
+
+```
