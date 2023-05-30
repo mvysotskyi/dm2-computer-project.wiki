@@ -51,3 +51,23 @@ This loop runs the run method of the Game object 3000 times, simulating the move
 The run method is responsible for executing the behavior of the ants in each step. It iterates through all the ants in the colony, calculates the possible moves for each ant, estimates the attractiveness of those moves, selects a move based on attractiveness, and updates the pheromone levels on the board accordingly.
 
 ## Visualisation 
+
+The module imports the necessary functions from the math module and the game module.
+
+Several color constants are defined using RGB values for various board elements, such as search cells, empty cells, food cells, obstacles, ants, base cells, and return cells.
+
+The dimensions of the game screen are set using the FIRESCREEN_WIDTH and FIRESCREEN_HEIGHT variables.
+
+The fire_screen is created using pygame.display.set_mode() with the specified dimensions.
+
+The draw_board() function is designed to draw a board on the screen based on the current state of the simulation.
+It receives the parameters screen, board (a two-dimensional array representing the state of the board), height (the number of rows on the board), width (the number of columns on the board), cell_size (the size of each cell in pixels), and maxes (a tuple of arrays representing the maximum values of various parameters).
+
+The function iterates over each cell of the board and assigns a color to it based on its state.
+It uses pygame.Surface() to create a surface for each cell and applies the corresponding color to it.
+
+For certain cell states, such as ants or pheromone trails, additional transparency effects are applied based on the maximum values of certain parameters.
+
+The colored surfaces are then blended (i.e. copied) onto the game screen in the appropriate location.
+
+Finally, pygame.display.flip() is called to refresh the display and show the drawn board.
