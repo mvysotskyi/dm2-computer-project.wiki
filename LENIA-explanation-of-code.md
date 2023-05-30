@@ -1,5 +1,26 @@
 ### LENIA explanation of code
 
+## Lenia
+
+The __init__ method is the initialization function of the Leina class. It takes several parameters: pattern, size, scale, start_x, and start_y. These parameters determine the initial configuration of the world. The pattern parameter specifies the pattern by which the world will be generated. The size parameter defines the size of the field. The scale parameter scales the template. The start_x and start_y parameters specify the starting position of the template in the world.
+
+The cells_amount method allows you to initialize several cells in the world. It takes two parameters: num (the number of cells to be added) and step (the distance between cells). It calls the __init_pattern method for each cell, updating the start position accordingly.
+
+The __init_pattern method initializes the world with the selected pattern. It retrieves cells from the pattern, resizes them to fit the scale, and places them in the world at the specified start position.
+
+The __bell_function method is a static method that defines a bell-shaped Gaussian function. It is used to calculate growth values in the world.
+The __smooth_ring_kernel method generates smooth ring kernels based on a template. It takes a radius as input and calculates the distance of each point from the center of the world. Using this distance, it determines the corresponding kernel values from the template. Then the kernel values are smoothed using the bell function. Finally, the method performs a Fast Fourier Transform (FFT) on the kernels and returns the resulting transformed kernels.
+
+The __growth method calculates the incremental value based on the bell function. It takes three parameters: U (the value for which the growth is calculated), m (the mean value of the function), and s (the standard deviation of the function). The method applies the bell function to the value and returns the incremental value.
+
+The __update method updates the world based on the current state. It applies the FFT to the channels of the world, calculates the incremental value using smooth ring kernels and bell functions, and generates new values for each channel. The updated values are stored in the world attribute of the Leina class.
+
+The following method updates the world by calling the __update method and returns the updated world.
+Code:
+```python
+
+```
+
 ## Visualisation
 
 The necessary modules have been imported:
