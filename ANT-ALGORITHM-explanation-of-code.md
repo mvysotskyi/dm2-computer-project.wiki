@@ -1,1 +1,13 @@
-111
+## Ant colony simulation 
+
+Board class: Represents the colony board. Has methods for creating obstacles, ant breeding points and food points.
+
+Ant class: Represents an automaton ant. Each ant has a position on the board, a search state, a return state, a remaining life time, pheromone strength, and other attributes. The make_move method updates the ant's position based on a given move and checks the surrounding cells to determine the ant's behavior.
+
+The PheromoneBoard class: Represents a map of pheromones on a board. Has a two-dimensional array to store the pheromone levels in each cell and methods to evaporate pheromones over time.
+
+Game classroom: Serves as the game engine that controls the simulation. It initializes the game with a board size, creates the environment by adding obstacles and food points, creates a base for the ants, and generates ants. The run method runs the simulation by iteratively moving ants, updating their positions, and changing the pheromone levels on the pheromone boards. It also handles pheromone evaporation. The generate_nearbase method generates a region near the base.
+
+functions generate_circle_coords and generate_rectangle_coords: These helper functions generate coordinates for obstacles or other shapes on the board.
+
+## 
