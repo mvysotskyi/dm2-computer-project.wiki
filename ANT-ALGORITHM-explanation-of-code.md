@@ -31,3 +31,5 @@ For certain cell states, such as ants or pheromone trails, additional transparen
 The colored surfaces are then blended (i.e. copied) onto the game screen in the appropriate location.
 
 Finally, pygame.display.flip() is called to refresh the display and show the drawn board.
+
+![Example of simulation](/Users/petroprokopetz/Desktop/project/our_balls/dis_math.gif)
