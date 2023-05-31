@@ -32,4 +32,4 @@ The colored surfaces are then blended (i.e. copied) onto the game screen in the 
 
 Finally, pygame.display.flip() is called to refresh the display and show the drawn board.
 
-![](https://drive.google.com/file/d/1DqWwWKwj-lXP4_JYPc85r2uIgC5v4Gc1/view?usp=share_link)
+![hello](https://drive.google.com/file/d/1DqWwWKwj-lXP4_JYPc85r2uIgC5v4Gc1/view?usp=share_link)
